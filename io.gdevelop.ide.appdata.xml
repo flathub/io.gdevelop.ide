@@ -28,8 +28,11 @@
 	<url type="bugtracker">https://forum.gdevelop.io/</url>
 	<launchable type="desktop-id">io.gdevelop.ide.desktop</launchable>
 	<releases>
-		<release version="5.6.289" date="2026-12-10">
+		<release version="5.7.290" date="2026-12-21">
 			<description></description>
+		</release>
+		<release version="5.6.289" date="2026-12-10">
+			<description/>
 		</release>
 		<release version="5.6.288" date="2026-12-02">
 			<description/>
