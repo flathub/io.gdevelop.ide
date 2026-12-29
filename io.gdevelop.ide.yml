@@ -26,8 +26,8 @@ modules:
 
     sources:
       - type: file
-        url: https://gdevelop-releases.s3.amazonaws.com/master/commit/678ab1a526bcbabd00219f162746b1a5a8945bbc/gdevelop_5.6.289_amd64.deb
-        sha256: 7f17ba4eaaddbfd308a884bb0c4bdab12ee48804a99bef279756d33ac26ab0ee
+        url: https://gdevelop-releases.s3.amazonaws.com/master/commit/44a4bb6120f1501efd8540518d428a0139fad88c/gdevelop_5.7.290_amd64.deb
+        sha256: 72973b94220e38605f598a4c5f344531c6b52726052ae016ffef9bd6a362eef1
         only-arches:
           - x86_64
         x-checker-data:
@@ -38,8 +38,8 @@ modules:
           url-query: |
             .[0] | "https://gdevelop-releases.s3.amazonaws.com/master/commit/" + .commit.sha + "/gdevelop_" + (.name| sub("^v"; "")) + "_amd64.deb"
       - type: file
-        url: https://gdevelop-releases.s3.amazonaws.com/master/commit/678ab1a526bcbabd00219f162746b1a5a8945bbc/gdevelop_5.6.289_arm64.deb
-        sha256: 70a7057d6399f81b78b931405ae0fcf4a495eddd61a4ee56339a22f9f27d1126
+        url: https://gdevelop-releases.s3.amazonaws.com/master/commit/44a4bb6120f1501efd8540518d428a0139fad88c/gdevelop_5.7.290_arm64.deb
+        sha256: a20edd56465b4681cbcb4eaa3eca804d245e1440e3ec55c51723d2318f70f62e
         only-arches:
           - aarch64
         x-checker-data:
